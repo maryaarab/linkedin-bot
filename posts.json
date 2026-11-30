@@ -5945,8 +5945,9 @@
     "text": "🚀 DevSecOps Engineer | JT4, LLC | Las Vegas, NV 🇺🇸\n\nElevate the security of software delivery in a cutting-edge environment. JT4, LLC, dedicated to supporting the U.S. Air Force, Space Force, and Navy, is looking for a skilled DevSecOps Engineer to enhance their continuous integration and delivery pipelines.\n\nThis role involves collaborating with a team of experts to automate security processes and ensure compliance while implementing innovative CI/CD solutions.\n\n📍 Las Vegas, NV\n💼 Full-time\n\nWhat you'll work on:\n🔸 Design and implement automated CI/CD pipelines using modern tools like GitHub Actions and AWS developer services.\n🔸 Integrate security checks into development workflows with Static and Dynamic Application Security Testing.\n🔸 Optimize containerized build environments and manage scaling solutions on Kubernetes.\n🔸 Deploy and manage Infrastructure as Code using Terraform and AWS CloudFormation.\n🔸 Ensure secure secrets management throughout the CI/CD processes.\n🔸 Collaborate with cybersecurity professionals to translate compliance policies into actionable automated checks.\n🔸 Troubleshoot deployment issues and enhance developer experience to streamline operations.\n\nSkills that can help you stand out:\n✅ Experience with CI/CD in air-gapped environments.\n✅ Proficiency in deploying Actions Runner Controller on Kubernetes.\n✅ Familiarity with security scanning tools such as Trivy or SonarQube.\n✅ Knowledge of AWS services relevant to software development.\n✅ Hands-on experience with container orchestration and management.\n\n👉 View the full details & apply: https://nextjoby.com/job/devsecops-engineer-3/?utm_source=linkedin\n\n#DevSecOps #EngineeringJobs #USJobs #LasVegasJobs #CyberSecurity #AWS #Kubernetes #SoftwareDevelopment",
     "location": "Las Vegas, NV",
     "category": "General Careers",
-    "posted": false,
-    "batch": "2026-11-30"
+    "posted": true,
+    "batch": "2026-11-30",
+    "posted_at": "2026-11-30T22:00:16.142334+00:00"
   },
   {
     "url": "https://nextjoby.com/job/commissioning-engineer-intern-kiewit-power-engineering-summer-2027/",
