@@ -2035,8 +2035,9 @@
     "link": "https://nextjoby.com/job/digital-design-and-mbd-mbe-engineer/?utm_source=pinterest&utm_medium=social",
     "image_url": "https://raw.githubusercontent.com/maryaarab/linkedin-bot/main/pins/images/9d9d28b203e6.png",
     "keywords": "Digital Design,MBD Engineer,Siemens NX,Engineering Jobs,Rolls-Royce,Acton IN",
-    "posted": false,
-    "batch": "2026-12-01"
+    "posted": true,
+    "batch": "2026-12-01",
+    "posted_at": "2026-12-01T14:00:17.926439+00:00"
   },
   {
     "title": "Staff Software Engineer – Control Plane Core Infrastructure at Confluent",
